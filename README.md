@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Vasavi! 👋
 
-<!--
-**vasavi-ai-prog/vasavi-ai-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | Python Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech CSE – Artificial Intelligence & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 AIML Intern
+
+I am passionate about developing intelligent applications using Artificial Intelligence, Machine Learning and Generative AI.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, Java, C
+- **Machine Learning:** Scikit-learn, Deep Learning,Tensorflow
+- **Generative AI:** LLMs, Agentic AI, LangChain
+- **OCR:** OpenCV, PaddleOCR, TrOCR
+- **Web Technologies:** HTML, CSS,Java script
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Large Language Models (LLMs)
+- Agentic AI
+- Optical Character Recognition (OCR)
+- Generative AI Applications
+- Python developer
+- Full stack developer
+
+##  Projects
+
+- Handwritten Text Recognition using OCR
+- AI-Based Document Validation
+- Intelligent Document Analysis
+- Generative AI Applications
+
+##  Currently Learning
+
+- Advanced Python
+- Machine Learning
+- Agentic AI
+- Deep Learning
+- LangChain
+- OCR models 
+- LLMs
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/purilladurganagapadmavasavi
+- **GitHub:** https://github.com/vasavi-ai-prog
+
+---
+
+⭐ Thanks for visiting my profile!
